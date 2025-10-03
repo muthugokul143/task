@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <style>
+        h1{
+            color: blue;
+        }
+        .italic{
+            font-style: italic;
+        }
+        #color{
+            background-color: pink;
+            padding: 20px;
+        }
+        .box{
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            margin: 30px;
+            border: 5px solid;
+            background-color: #f2f2f2;
+        }
+        .container{
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+            padding: 30px;
+            background-image: url(image/bg.jpg);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 1px solid black;
+            text-align: center;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+        .static{
+            position: static;
+        }
+        .relative{
+            position: relative;
+            top: 20px;
+            left: 20px;
+        }
+        .absolute{
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+        .fixed{
+            position: fixed;
+            top: 0;
+            right: 0;
+        }
+        .sticky{
+            position: sticky;
+            top: 0;
+        }
+        .content{
+            height: 1000px;
+        }
+        .desgin{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 300px;
+            border: 1px solid #000;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: #f2f2f2;
+            border: 1px solid #000;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .float-left{
+            float:left;
+            width: 50%;
+            background-color: #ccc;
+            padding: 10px;
+
+        }
+        .float-right{
+            float:right;
+            width: 50%;
+            background-color: #ddd;
+            padding: 10px;
+        }
+    </style>
+    
+
+</head>
+<body>
+    <h1>Heading</h1>
+    <p class="italic">This is a para</p>
+    <div id="color">This is a div tag</div>
+    <hr>
+    <div class="box">This is a box</div>
+    <hr>
+    <div class="container">Hello</div>
+    <hr>
+    <div class="box static">static</div>
+    <div class="box relative">relative</div>
+    <div class="box absolute">absolute</div>
+    <div class="box fixed">fixed</div>
+    <div class="box sticky">sticky</div>
+    <div class="content"></div>
+    <hr>
+    <div class="desgin">
+        <div class="box">box1</div>
+        <div class="box">box2</div>
+        <div class="box">box3</div>
+
+        <p class="float-left">This is a box</p>
+        <p class="float-right">This is a fan</p>
+
+    </div>
+
+    
+
+    
+</body>
+</html> 
